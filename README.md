@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- TODO: Confirm display name & role title if different -->
-# Hi, I'm Aslam Rizwan 👋
+# Hi, I'm Mohd.Aslam Rizwan 👋
 
 **Senior DevSecOps & Cloud Platform Engineer · 6+ Years of Experience**
 
